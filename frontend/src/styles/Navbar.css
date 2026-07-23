@@ -1,0 +1,46 @@
+.navbar {
+    background: linear-gradient(135deg, #0d6efd 0%, #000 100%);
+    height: auto;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1050;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 20px !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+.nav-link.active {
+    font-weight: bold;
+}
+
+.logo-pic {
+    background: #0d6efd;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+
+#navProfilePic.active-profile {
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    transform: scale(1.05);
+}
+
+#navProfilePic:hover {
+    border: 3px solid #ffffff;
+    transform: scale(1.05);
+}
+
+.profile-pic a {
+    color: white !important;
+}

@@ -1,0 +1,17 @@
+/* About Page Specific Styles */
+.about-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://unsplash.com');
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+}
+
+.text-primary {
+    color: #0d6efd !important;
+}
+
+.shadow-sm:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}

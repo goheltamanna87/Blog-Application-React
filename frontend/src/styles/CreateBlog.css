@@ -1,0 +1,15 @@
+.create-blog-card {
+    margin: 60px auto;
+    background: white;
+}
+
+.preview-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid #0d6efd;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+    background-color: #f8f9fa;
+}
